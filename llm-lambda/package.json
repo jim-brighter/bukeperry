@@ -9,19 +9,19 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@aws-sdk/client-dynamodb": "^3.1186.0",
-    "@aws-sdk/client-lambda": "^3.1186.0",
-    "@aws-sdk/client-secrets-manager": "^3.1186.0",
-    "@aws-sdk/lib-dynamodb": "^3.1186.0",
+    "@aws-sdk/client-dynamodb": "^3.1190.0",
+    "@aws-sdk/client-lambda": "^3.1190.0",
+    "@aws-sdk/client-secrets-manager": "^3.1190.0",
+    "@aws-sdk/lib-dynamodb": "^3.1190.0",
     "@aws/bedrock-token-generator": "^1.1.0",
     "discord-interactions": "^4.4.0",
-    "openai": "^7.71.0"
+    "openai": "^7.74.1"
   },
   "devDependencies": {
-    "@types/aws-lambda": "^8.10.164",
-    "@types/node": "^26.6.11",
+    "@types/aws-lambda": "^8.10.165",
+    "@types/node": "^26.6.12",
     "esbuild": "^0.28.2",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2",
     "vitest": "^5.1.2"
   }
